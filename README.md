@@ -42,8 +42,6 @@
 
 - Number plate recognition system that will allow the security personnel to know the authorized cars
 
-![](car-drives-barrier-blocking-exit-260nw-2364604423.webp)
-
 
 
 
